@@ -17,7 +17,7 @@
   * Users and Guests will have the ability to view and listen to tracks.
   * Page will contain links to album and artist page.
 
-## Bonus Features
+# Bonus Features
 
 ### Bonus 1: Search Bar
   * Users and Guests will have the ability to view albums page.
