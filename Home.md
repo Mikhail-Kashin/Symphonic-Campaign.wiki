@@ -1,1 +1,1 @@
-Welcome to the React-Redux wiki!
+Welcome to the Symphonic-Campaign wiki!
