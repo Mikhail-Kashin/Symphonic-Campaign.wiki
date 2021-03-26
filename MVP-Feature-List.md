@@ -29,4 +29,4 @@
   * Users will have a follow page that will be organized to display artist, albums and tracks that are 'followed'.
 
 ### Bonus 4: Playlist
-  * Users will have the ability
+  * Users will have the ability to create custom Playlists.
