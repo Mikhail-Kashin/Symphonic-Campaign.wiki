@@ -24,7 +24,7 @@ updatedAt | timestamp| not null
 ## `albums`
 Column Name | Data Type | Details
 ------|-------|---------------------
-id | int | primary key, not null
+`id` | int | primary key, not null
 name | string | not null
 artistId | int | not null, foreign key
 name | int | not null, foreign key
@@ -36,7 +36,7 @@ updatedAt | timestamp| not null
 ## `tracks`
 Column Name | Data Type | Details
 ------|-------|---------------------
-id | int | primary key, not null
+`id` | int | primary key, not null
 artistId | int | not null, foreign key
 albumId | int | not null, foreign key
 name | string | not null
