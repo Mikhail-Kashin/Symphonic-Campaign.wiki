@@ -23,7 +23,7 @@
   * Users and Guests will have the ability to view albums page.
 
 ### Bonus 2: Upload/download songs
-  * Users and Guests will have the ability to upload and download songs.
+  * Users will have the ability to upload and download songs.
 
 ### Bonus 3: Follow Page
   * Users will have a follow page that will be organized to display artist, albums and tracks that are 'followed'.
