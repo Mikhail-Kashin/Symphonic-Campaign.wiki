@@ -1,4 +1,4 @@
-
+![schema attempt 1](https://user-images.githubusercontent.com/75585372/112702067-b4715000-8e68-11eb-879c-b2a4cfe9c525.PNG)
 
 # Main Feature Tables
 
