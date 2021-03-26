@@ -6,14 +6,14 @@
   * Users will have the ability to do the following: `Sign-up`, `Log-in`, `Log-out`. 
   * Guests will have the ability to use a `Demo` feature to login and access all normal functionality of a registered user.
 
-### 3. artists
+### 3. Artists
   * Users and Guests will have the ability to view artists page. 
 
-### 4. albums
+### 4. Albums
   * Users and Guests will have the ability to view albums page.
   * Page will contain link to the artist page.
 
-### 5. tracks
+### 5. Tracks
   * Users and Guests will have the ability to view and listen to tracks.
   * Page will contain links to album and artist page.
 
