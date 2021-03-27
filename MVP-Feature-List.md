@@ -20,8 +20,7 @@
 # Bonus Features
 
 ### Bonus 1: Search Bar
-  * Users and Guests will have the ability to view albums page.
-
+  * Users and Guests will have the ability to search for Tracks, Albums and Artists.
 ### Bonus 2: Upload/download songs
   * Users will have the ability to upload and download songs.
 
