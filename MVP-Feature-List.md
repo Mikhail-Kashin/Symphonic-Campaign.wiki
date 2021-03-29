@@ -1,21 +1,17 @@
 # MVP Features
 
-### 1. Set up hosting on `Heroku`
+### 1. Song Player
+  * Create () that will be able to play Songs.
   
-### 2. Account Creation / Login / Logout / Guest-Login
-  * Users will have the ability to do the following: `Sign-up`, `Log-in`, `Log-out`. 
-  * Guests will have the ability to use a `Demo` feature to login and access all normal functionality of a registered user.
+### 2. Artists
+  * Profile page for Artists.
+  * Will be able to upload tracks and albums.
 
-### 3. Artists
-  * Users and Guests will have the ability to view artists page. 
+### 3. Albums
+  * Will display Albums and clickable track links.
 
-### 4. Albums
-  * Users and Guests will have the ability to view albums page.
-  * Page will contain link to the artist page.
-
-### 5. Tracks
-  * Users and Guests will have the ability to view and listen to tracks.
-  * Page will contain links to album and artist page.
+### 4. Tracks
+  * Will lead to track page where you can listen to the track.
 
 # Bonus Features
 
